@@ -1,7 +1,7 @@
 (() => {
   const messages = {
     'site.title': ['aiao · 用 AI 创造更好的产品', 'aiao · Better products with AI'],
-    'site.description': ['aiao 上海艾奥网络科技有限公司，致力于用 AI 创造更好的产品。探索 RxDB、Aiao Media、Aiao VSCode 与 RxDB P2P', 'Aiao builds better products with AI. Explore RxDB, Aiao Media, Aiao VSCode and RxDB P2P from Shanghai Aiao Network Technology.'],
+    'site.description': ['aiao 上海艾奥网络科技有限公司，致力于用 AI 创造更好的产品。探索 RxDB、Aiao Media、Aiao VSCode 与 Aiao Desktop', 'Aiao builds better products with AI. Explore RxDB, Aiao Media, Aiao VSCode and Aiao Desktop from Shanghai Aiao Network Technology.'],
     'site.socialDescription': ['从开源工具到创作产品，用 AI 让想法成为产品', 'From open source tools to creative products, turn ideas into products with AI.'],
     'site.ogLocale': ['zh_CN', 'en_US'],
     'skip': ['跳转到主要内容', 'Skip to main content'],
@@ -30,9 +30,8 @@
     'media.open': ['开始创作', 'Start creating'],
     'vscode.description': ['在浏览器中阅读、编写与探索代码', 'Read, write and explore code in your browser'],
     'vscode.open': ['打开工作台', 'Open workspace'],
-    'p2p.badge': ['实验室', 'Experimental'],
-    'p2p.description': ['探索 RxDB 的点对点连接与跨设备数据同步', 'Explore peer to peer connections and data sync across devices with RxDB'],
-    'p2p.open': ['体验 P2P', 'Try P2P'],
+    'desktop.description': ['浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码', 'A macOS-style desktop in your browser. Manage files in Finder and run code in Terminal.'],
+    'desktop.open': ['打开桌面', 'Open desktop'],
     'opensource.title': ['开源 一起做得更好', 'Better together in the open'],
     'opensource.description': ['RxDB 以 MIT 许可开源，欢迎一起参与', 'RxDB is open source under the MIT license and open to your contributions'],
     'opensource.join': ['一起在 GitHub 上构建', 'Build with us on GitHub'],

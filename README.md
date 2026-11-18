@@ -81,7 +81,7 @@ npm run deploy:preview
 | RxDB | Local-first TypeScript 全栈数据层 | https://rxdb.aiao.io |
 | Aiao Media | 创作工作台 | https://media.aiao.io |
 | Aiao VSCode | 浏览器开发工作台 | https://vscode.aiao.io |
-| RxDB P2P | 点对点连接与数据同步探索 | https://aiao-rxdb-p2p.aiao.workers.dev |
+| Aiao Desktop | 浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码 | https://desktop.aiao.io |
 
 RxDB 源码：https://github.com/aiao-io/rxdb 。VSCode 的 HTTPS 入口已在制作时确认可访问。
 
@@ -96,7 +96,7 @@ RxDB 源码：https://github.com/aiao-io/rxdb 。VSCode 的 HTTPS 入口已在�
 - `public/assets/`：用户提供的原始 Logo、网页优化版品牌图标、社交分享图片。
 - `wrangler.jsonc`：Cloudflare 发布名、静态资源目录、自定义域名。
 
-页面正文直接写在 HTML 中，关闭 JavaScript 仍可阅读内容并打开所有产品入口。产品图为概念视觉，介绍以各产品公开定位为基础。
+页面正文直接写在 HTML 中，关闭 JavaScript 仍可阅读内容并打开所有产品入口。Aiao Desktop 卡片使用产品截图与官方图标，文案依据[产品 README](https://github.com/aiao-io/rxdb/blob/012-web-desktop-product/aiao-desktop/README.md)；其他产品图为概念视觉。
 
 `public/assets/logo.png` 是平面品牌 Logo，`public/assets/logo-2.png` 是立体品牌 Logo。导航和页脚使用平面版的优化资源，首屏使用立体版。整站采用白底、深蓝文字和亮蓝强调色，橙红色用于少量点缀。原始 Logo 文件保持不变。
 

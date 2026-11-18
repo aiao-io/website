@@ -125,10 +125,10 @@
 }
 
 .motion-enabled .product-card.tilt-active::after { opacity: 1; }
-.product-card .media-tile, .product-card .mini-editor, .product-card .network-hub, .product-card .editor-floating-key { transition: translate .3s ease-out; }
+.product-card .media-tile, .product-card .mini-editor, .product-card .desktop-preview, .product-card .editor-floating-key { transition: translate .3s ease-out; }
 .motion-enabled .tilt-active .media-tile,
 .motion-enabled .tilt-active .mini-editor,
-.motion-enabled .tilt-active .network-hub,
+.motion-enabled .tilt-active .desktop-preview,
 .motion-enabled .tilt-active .editor-floating-key {
   translate: calc(var(--pointer-x, 0) * 5px) calc(var(--pointer-y, 0) * 5px);
 }
@@ -138,8 +138,7 @@
 .motion-paused .orbit-track,
 .motion-paused .opensource-orbit,
 .hero-art.is-offscreen .hero-logo,
-.motion-paused .hero-logo,
-.motion-paused .network-flow { animation-play-state: paused; }
+.motion-paused .hero-logo { animation-play-state: paused; }
 
 @keyframes orbit-spin {
   from { transform: rotate(var(--orbit-start, 0deg)); }

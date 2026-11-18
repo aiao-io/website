@@ -36,7 +36,6 @@
   .product-logo { width: 40px; height: 40px; }
   .product-logo .icon { width: 20px; height: 20px; }
   .rxdb-logo { width: 44px; height: 44px; }
-  .experimental-badge { font-size: 10px; }
   .media-tile { width: clamp(160px, 9vw, 220px); height: clamp(190px, 10.8vw, 264px); border-width: 5px; }
   .tile-front { top: 17%; left: 20%; padding: 16px; }
   .tile-back { top: 21%; }
@@ -54,10 +53,6 @@
   .editor-lines { font-size: clamp(8px, .48vw, 11px); padding: 14px 12px; }
   .mini-editor-bottom { font-size: 7px; padding: 5px 12px; }
   .editor-floating-key { width: 52px; height: 46px; font-size: 22px; right: 8%; bottom: 12%; }
-  .network-node { width: clamp(44px, 2.8vw, 64px); height: clamp(44px, 2.8vw, 64px); border-radius: 13px; }
-  .network-node .icon { width: 23px; height: 23px; }
-  .network-hub { width: clamp(70px, 4.2vw, 92px); height: clamp(70px, 4.2vw, 92px); border-radius: 20px; }
-  .network-hub .icon { width: 32px; height: 32px; }
   .opensource-grid { padding-block: 110px; gap: 100px; }
   .opensource-art { width: clamp(320px, 18vw, 440px); height: clamp(320px, 18vw, 440px); }
   .opensource-code { font-size: clamp(96px, 5vw, 120px); }
@@ -184,7 +179,6 @@
   .card-title-row { margin-bottom: 14px; }
   .product-logo { width: 30px; height: 30px; }
   .product-logo .icon { width: 16px; height: 16px; }
-  .experimental-badge { font-size: 7px; padding: 2px 4px; }
   .card-visual { height: 190px; }
   .media-tile { width: 95px; height: 121px; border-width: 3px; }
   .tile-front { left: 12%; top: 38px; padding: 9px; }
@@ -203,10 +197,6 @@
   .editor-lines { font-size: 5px; padding: 8px 4px; }
   .editor-lines i { margin-right: 5px; }
   .editor-floating-key { width: 30px; height: 29px; right: 13px; bottom: 20px; font-size: 14px; }
-  .network-node { width: 30px; height: 30px; border-radius: 7px; }
-  .network-node .icon { width: 14px; height: 14px; }
-  .network-hub { width: 46px; height: 46px; border-radius: 12px; border-width: 4px; }
-  .network-hub .icon { width: 20px; height: 20px; }
   .card-link { font-size: 10px; }
   .circle-arrow { width: 25px; height: 25px; }
   .circle-arrow .icon { width: 12px; height: 12px; }
@@ -293,7 +283,6 @@
   .card-link { font-size: 12px; margin-top: 24px; }
   .circle-arrow { width: 33px; height: 33px; }
   .circle-arrow .icon { width: 16px; height: 16px; }
-  .experimental-badge { font-size: 9px; padding: 3px 6px; }
   .media-tile { width: 143px; height: 168px; border-width: 4px; }
   .tile-front { left: 20%; top: 42px; padding: 13px; }
   .tile-back { left: 46%; top: 48px; }
@@ -312,10 +301,6 @@
   .editor-lines i { margin-right: 10px; }
   .mini-editor-bottom { font-size: 5px; padding: 4px 11px; }
   .editor-floating-key { width: 43px; height: 40px; font-size: 20px; right: 25px; bottom: 21px; }
-  .network-node { width: 40px; height: 40px; border-radius: 10px; }
-  .network-node .icon { width: 19px; height: 19px; }
-  .network-hub { width: 64px; height: 64px; border-width: 5px; border-radius: 16px; }
-  .network-hub .icon { width: 26px; height: 26px; }
   .opensource-grid { grid-template-columns: 1fr; padding-block: 52px; gap: 50px; }
   .opensource-art { width: 205px; height: 205px; margin-block: 20px 0; }
   .opensource-art::after { inset: -20px; }

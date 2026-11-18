@@ -161,8 +161,6 @@
   .card-link:hover .circle-arrow { background: #e9eeff; border-color: #cdd7ff; transform: rotate(7deg); }
   .media-logo { background: #fff0e8; color: #bd5134; }
   .vscode-logo { background: #e9eeff; color: #3e5ada; }
-  .p2p-logo { background: #f0eaff; color: #7951cc; }
-  .experimental-badge { font-size: 8px; font-weight: 450; letter-spacing: 0; color: #6e55a2; border: 1px solid #e4dafa; border-radius: 4px; padding: 3px 6px; }
   .media-visual { background: #fff1e9; }
   .media-tile { position: absolute; width: 138px; height: 160px; overflow: hidden; border: 4px solid #fff; border-radius: 6px; box-shadow: 0 7px 20px #474d6315; transition: transform .4s; }
   .tile-back { top: 47px; left: 46%; transform: rotate(12deg); background: #f1c5b5; }
@@ -187,18 +185,8 @@
   .mini-editor-bottom { color: #fff; display: flex; justify-content: space-between; padding: 3px 9px; background: #3454b7; font: 5px 'SFMono-Regular', Consolas, monospace; }
   .cursor { display: inline-block; width: 1px; height: 8px; background: #93b1ff; margin-left: 2px; vertical-align: middle; }
   .editor-floating-key { position: absolute; display: grid; place-items: center; right: 23px; bottom: 19px; width: 40px; height: 36px; border: 1px solid #dadce5; border-bottom-width: 3px; border-radius: 7px; background: #fafafc; color: #4763c3; font-size: 17px; font-family: monospace; transform: rotate(8deg); box-shadow: 0 5px 10px #565d7710; }
-  .p2p-visual { background: #f0edff; }
-  .network-lines { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: #b8a5e0; stroke-width: 1; stroke-dasharray: 4 5; }
-  .network-flow { stroke: #7953c6; stroke-dasharray: 4 85; stroke-width: 2; animation: network-flow 8s linear infinite; }
-  .network-node, .network-hub { position: absolute; display: grid; place-items: center; transform: translate(-50%,-50%); border: 1px solid #dfd4f3; border-radius: 9px; background: #fbfaff; color: #8762cc; box-shadow: 0 4px 10px #7661b514; }
-  .network-node { width: 37px; height: 37px; }
-  .network-node .icon { width: 17px; height: 17px; }
-  .node-one { left: 24.4%; top: 37.7%; transform: translate(-50%,-50%) rotate(-10deg); }
-  .node-two { left: 76.1%; top: 30.3%; transform: translate(-50%,-50%) rotate(10deg); }
-  .node-three { left: 21.7%; top: 77.5%; }
-  .node-four { left: 75.8%; top: 79.9%; transform: translate(-50%,-50%) rotate(-7deg); }
-  .network-hub { left: 48.9%; top: 60.2%; width: 58px; height: 58px; border: 5px solid #e2d9f7; border-radius: 16px; background: #8864d0; color: #fff; box-shadow: 0 0 0 9px #c4b1eb22; }
-  .network-hub .icon { width: 23px; height: 23px; }
+  .desktop-visual { display: flex; align-items: center; justify-content: center; background: #e8f3f3; }
+  .desktop-preview { width: auto; height: auto; max-width: 86%; max-height: 82%; border-radius: 6px; box-shadow: 0 8px 20px #204f632b; }
 
   .opensource-section { overflow: hidden; border-block: 1px solid var(--line); background: #f0f3fd; }
   .opensource-grid { display: grid; grid-template-columns: 1fr 1.2fr; align-items: center; gap: 70px; padding-block: 65px; }
@@ -240,5 +228,4 @@
   .footer-bottom { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); padding-block: 20px 24px; color: #585e79; font-size: 11px; }
 
   @keyframes brand-float { 0%,100% { transform: translate(-50%,-50%) rotate(-2deg); } 50% { transform: translate(-50%,-52%) rotate(2deg); } }
-  @keyframes network-flow { to { stroke-dashoffset: -178; } }
 }
