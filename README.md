@@ -76,14 +76,14 @@ npm run deploy:preview
 - 大屏幕使用流式内容宽度：1920px 视口约 1520px、2560px 视口约 1920px，最大 2080px；同步放大首屏、产品插图和字号。1800px 以上的两侧留白加入淡蓝网格、光晕和轨道线。
 - 移动端导航、键盘焦点、跳转正文链接支持。
 
-| 产品 | 定位 | 入口 |
-| --- | --- | --- |
-| RxDB | Local-first TypeScript 全栈数据层 | https://rxdb.aiao.io |
-| Aiao Media | 创作工作台 | https://media.aiao.io |
-| Aiao VSCode | 浏览器开发工作台 | https://vscode.aiao.io |
-| Aiao Desktop | 浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码 | https://desktop.aiao.io |
+| 产品 | 定位 | 状态 | 入口 |
+| --- | --- | --- | --- |
+| RxDB | Local-first TypeScript 全栈数据层 | 开源项目 | https://rxdb.aiao.io |
+| Aiao Media | 创作工作台 | 开发中 | https://media.aiao.io |
+| Isleway | 桌面隐私浏览器，可为每个身份使用独立的浏览数据和代理 | 开发中 | http://isleway.aiao.io |
+| Aiao Desktop | 浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码 | 开发中 | https://desktop.aiao.io |
 
-RxDB 源码：https://github.com/aiao-io/rxdb 。VSCode 的 HTTPS 入口已在制作时确认可访问。
+[RxDB 源码](https://github.com/aiao-io/rxdb)
 
 ## 内容维护
 
@@ -96,7 +96,7 @@ RxDB 源码：https://github.com/aiao-io/rxdb 。VSCode 的 HTTPS 入口已在�
 - `public/assets/`：用户提供的原始 Logo、网页优化版品牌图标、社交分享图片。
 - `wrangler.jsonc`：Cloudflare 发布名、静态资源目录、自定义域名。
 
-页面正文直接写在 HTML 中，关闭 JavaScript 仍可阅读内容并打开所有产品入口。Aiao Desktop 卡片使用产品截图与官方图标，文案依据[产品 README](https://github.com/aiao-io/rxdb/blob/012-web-desktop-product/aiao-desktop/README.md)；其他产品图为概念视觉。
+页面正文直接写在 HTML 中，关闭 JavaScript 仍可阅读内容并打开已提供的产品入口。Isleway 卡片使用应用图标并链接到产品官网，Aiao Desktop 卡片使用产品截图与官方图标，文案依据 [Aiao Desktop README](https://github.com/aiao-io/rxdb/blob/012-web-desktop-product/aiao-desktop/README.md)。
 
 `public/assets/logo.png` 是平面品牌 Logo，`public/assets/logo-2.png` 是立体品牌 Logo。导航和页脚使用平面版的优化资源，首屏使用立体版。整站采用白底、深蓝文字和亮蓝强调色，橙红色用于少量点缀。原始 Logo 文件保持不变。
 

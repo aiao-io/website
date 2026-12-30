@@ -1,7 +1,7 @@
 (() => {
   const messages = {
     'site.title': ['aiao · 用 AI 创造更好的产品', 'aiao · Better products with AI'],
-    'site.description': ['aiao 上海艾奥网络科技有限公司，致力于用 AI 创造更好的产品。探索 RxDB、Aiao Media、Aiao VSCode 与 Aiao Desktop', 'Aiao builds better products with AI. Explore RxDB, Aiao Media, Aiao VSCode and Aiao Desktop from Shanghai Aiao Network Technology.'],
+    'site.description': ['aiao 上海艾奥网络科技有限公司，致力于用 AI 创造更好的产品。探索 RxDB、Aiao Media、Isleway 与 Aiao Desktop', 'Aiao builds better products with AI. Explore RxDB, Aiao Media, Isleway and Aiao Desktop from Shanghai Aiao Network Technology.'],
     'site.socialDescription': ['从开源工具到创作产品，用 AI 让想法成为产品', 'From open source tools to creative products, turn ideas into products with AI.'],
     'site.ogLocale': ['zh_CN', 'en_US'],
     'skip': ['跳转到主要内容', 'Skip to main content'],
@@ -19,6 +19,7 @@
     'hero.opensource': ['从开源开始', 'Start with open source'],
     'hero.image': ['艾奥品牌标志 蓝色与橙红色交织的立体字母 a', 'Aiao brand mark with a blue and coral three dimensional letter a'],
     'products.title': ['让创作更简单', 'Simpler tools for creativity'],
+    'products.inDevelopment': ['开发中', 'In development'],
     'rxdb.badge': ['开源项目', 'Open source'],
     'rxdb.description': ['面向 Local-first 应用的 TypeScript 全栈数据层', 'A TypeScript data layer for local first apps'],
     'rxdb.model': ['用一份模型连接数据库、类型与响应式界面', 'One model for your database, types and reactive UI'],
@@ -28,8 +29,8 @@
     'rxdb.code': ['RxDB 实体模型代码示例', 'RxDB entity model code example'],
     'media.description': ['浏览器里的内容创作工作台', 'Your workspace for creating content in the browser'],
     'media.open': ['开始创作', 'Start creating'],
-    'vscode.description': ['在浏览器中阅读、编写与探索代码', 'Read, write and explore code in your browser'],
-    'vscode.open': ['打开工作台', 'Open workspace'],
+    'isleway.description': ['桌面隐私浏览器，可为每个身份使用独立的浏览数据和代理', 'A desktop privacy browser with separate browsing data and proxy settings for each identity.'],
+    'isleway.open': ['访问官网', 'Visit website'],
     'desktop.description': ['浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码', 'A macOS-style desktop in your browser. Manage files in Finder and run code in Terminal.'],
     'desktop.open': ['打开桌面', 'Open desktop'],
     'opensource.title': ['开源 一起做得更好', 'Better together in the open'],
