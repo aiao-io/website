@@ -26,6 +26,23 @@ npm run preview
 
 已提供 `wrangler.jsonc`，使用 Workers Static Assets 托管整个静态网站，目标域名为 `aiao.io`。部署账号需要有该域名对应 Cloudflare zone 的访问权限。
 
+### 打标签自动发布
+
+在 main 分支的提交上推送 `v` 开头的标签，GitHub Actions 会自动构建并发布到正式站：
+
+```sh
+git switch main && git pull
+git tag v1.0.1
+git push origin v1.0.1
+```
+
+流程定义在 `.github/workflows/deploy.yml`。标签指向的提交不在 main 上时会停止发布。仓库的 Actions Secrets 需要配置：
+
+- `CLOUDFLARE_API_TOKEN`：Cloudflare API Token，需要 Workers Scripts 编辑、Workers Routes 编辑和 Zone 读取权限，域名范围限定为 `aiao.io`。
+- `CLOUDFLARE_ACCOUNT_ID`：Cloudflare 账号 ID。
+
+### 本机手动发布
+
 首次在本机部署先登录：
 
 ```sh
