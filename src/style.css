@@ -124,6 +124,7 @@
   .badge { display: inline-flex; align-items: center; gap: 6px; border: 1px solid; border-radius: 5px; padding: 4px 8px; font-size: 9px; line-height: 1.5; }
   .badge-dark { color: #c6d0ff; border-color: #8d9feb40; background: #6882e718; }
   .badge-dark .status-dot { width: 4px; height: 4px; background: #a3b4ff; }
+  .badge-development { border-color: #dce4ff; background: #f2f5ff; color: #3c509e; font-size: 11px; white-space: nowrap; }
   .featured-heading { margin-top: 24px; }
   .featured-heading h3 { display: flex; align-items: center; gap: 13px; font-size: 36px; line-height: 1.2; letter-spacing: -1px; font-weight: 600; }
   .featured-description { color: #bcc4dc; font-size: clamp(20px, 1.1vw, 24px); line-height: 1.7; margin-top: 15px; }
@@ -160,7 +161,6 @@
   .circle-arrow .icon { width: 15px; height: 15px; }
   .card-link:hover .circle-arrow { background: #e9eeff; border-color: #cdd7ff; transform: rotate(7deg); }
   .media-logo { background: #fff0e8; color: #bd5134; }
-  .vscode-logo { background: #e9eeff; color: #3e5ada; }
   .media-visual { background: #fff1e9; }
   .media-tile { position: absolute; width: 138px; height: 160px; overflow: hidden; border: 4px solid #fff; border-radius: 6px; box-shadow: 0 7px 20px #474d6315; transition: transform .4s; }
   .tile-back { top: 47px; left: 46%; transform: rotate(12deg); background: #f1c5b5; }
@@ -174,17 +174,11 @@
   .tile-title em { font-weight: 400; color: #ab432f; }
   .media-card:hover .tile-front { transform: rotate(-13deg) translate(-3px,-3px); }
   .media-card:hover .tile-back { transform: rotate(16deg) translate(3px,-3px); }
-  .vscode-visual { background: #eaf0ff; }
-  .mini-editor { position: absolute; top: 49px; left: 7%; width: 86%; border: 1px solid #455780; border-radius: 7px; overflow: hidden; background: #1c2543; color: #d9e3ff; transform: perspective(800px) rotateY(-8deg) rotateZ(-3deg); box-shadow: 5px 12px 22px #243e8d26; }
-  .mini-editor-top { display: flex; align-items: center; gap: 34px; border-bottom: 1px solid #3d4b70; padding: 9px 11px; font: 7px 'SFMono-Regular', Consolas, monospace; color: #bdc9e8; }
-  .mini-editor-body { display: flex; min-height: 115px; }
-  .editor-sidebar { display: flex; flex-direction: column; gap: 14px; padding: 11px 8px; border-right: 1px solid #3d4b70; }
-  .editor-sidebar .icon { width: 12px; height: 12px; color: #9baedb; }
-  .editor-lines { padding: 10px 7px; font: 7px/1.9 'SFMono-Regular', Consolas, monospace; white-space: nowrap; }
-  .editor-lines i { display: inline-block; margin-right: 10px; font-style: normal; color: #a5b6dc; }
-  .mini-editor-bottom { color: #fff; display: flex; justify-content: space-between; padding: 3px 9px; background: #3454b7; font: 5px 'SFMono-Regular', Consolas, monospace; }
-  .cursor { display: inline-block; width: 1px; height: 8px; background: #93b1ff; margin-left: 2px; vertical-align: middle; }
-  .editor-floating-key { position: absolute; display: grid; place-items: center; right: 23px; bottom: 19px; width: 40px; height: 36px; border: 1px solid #dadce5; border-bottom-width: 3px; border-radius: 7px; background: #fafafc; color: #4763c3; font-size: 17px; font-family: monospace; transform: rotate(8deg); box-shadow: 0 5px 10px #565d7710; }
+  .isleway-visual { display: grid; place-items: center; background: radial-gradient(ellipse at center, #f7fbff, #e7eeff 75%); }
+  .isleway-visual::before, .isleway-visual::after { content: ''; grid-area: 1 / 1; width: min(53%, 220px); aspect-ratio: 1.25; border: 1px solid #b9cbef; border-radius: 14px; background: #ffffff4d; }
+  .isleway-visual::before { transform: translateX(-15%) rotate(-12deg); }
+  .isleway-visual::after { transform: translateX(15%) rotate(12deg); }
+  .isleway-preview { grid-area: 1 / 1; z-index: 1; width: clamp(96px, 9vw, 156px); height: auto; filter: drop-shadow(0 10px 16px #203e7838); }
   .desktop-visual { display: flex; align-items: center; justify-content: center; background: #e8f3f3; }
   .desktop-preview { width: auto; height: auto; max-width: 86%; max-height: 82%; border-radius: 6px; box-shadow: 0 8px 20px #204f632b; }
 
