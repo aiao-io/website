@@ -95,7 +95,7 @@ npm run deploy:preview
 
 | 产品 | 定位 | 状态 | 入口 |
 | --- | --- | --- | --- |
-| RxDB | Local-first TypeScript 全栈数据层 | 开源项目 | https://rxdb.aiao.io |
+| RxDB | Local-first TypeScript 全栈数据层 | 开源项目 | https://docs.aiao.io |
 | Aiao Media | 创作工作台 | 开发中 | https://media.aiao.io |
 | Isleway | 桌面隐私浏览器，可为每个身份使用独立的浏览数据和代理 | 开发中 | http://isleway.aiao.io |
 | Aiao Desktop | 浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码 | 开发中 | https://desktop.aiao.io |
