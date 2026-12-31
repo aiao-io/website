@@ -100,7 +100,7 @@ npm run deploy:preview
 | Isleway | 桌面隐私浏览器，可为每个身份使用独立的浏览数据和代理 | 开发中 | http://isleway.aiao.io |
 | Aiao Desktop | 浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码 | 开发中 | https://desktop.aiao.io |
 
-[RxDB 源码](https://github.com/aiao-io/rxdb)
+[RxDB 源码](https://github.com/aiao-io/aiao)
 
 ## 内容维护
 
