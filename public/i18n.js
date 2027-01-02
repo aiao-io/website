@@ -32,7 +32,7 @@
     'isleway.description': ['桌面隐私浏览器，可为每个身份使用独立的浏览数据和代理', 'A desktop privacy browser with separate browsing data and proxy settings for each identity.'],
     'isleway.open': ['访问官网', 'Visit website'],
     'desktop.description': ['浏览器里的 macOS 风格桌面，用 Finder 管理文件，在终端运行代码', 'A macOS-style desktop in your browser. Manage files in Finder and run code in Terminal.'],
-    'desktop.open': ['打开桌面', 'Open desktop'],
+    'desktop.open': ['访问官网', 'Visit website'],
     'opensource.title': ['开源 一起做得更好', 'Better together in the open'],
     'opensource.description': ['RxDB 以 MIT 许可开源，欢迎一起参与', 'RxDB is open source under the MIT license and open to your contributions'],
     'opensource.join': ['一起在 GitHub 上构建', 'Build with us on GitHub'],
